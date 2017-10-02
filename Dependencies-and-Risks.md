@@ -1,14 +1,22 @@
-# Risk 1: The Autism Spectrum is broad and extensive.
-Our app targets only a sliver of people on the spectrum. 
+# Risk 1: Multiple API Requests
+An issue that may arise when utilizing the app is maintaining cross communication between multiple users. We may need to use an API that can handle multiple user connections to a server. When gathering resources for our app, we need to make requests to several third party APIs. We need to make sure that each requests produces a response that has successfully obtained data. 
 
-# Risk 2: 
+# Risk 2: Exclusivity and the Autism Spectrum
+We also realize that the Autism Spectrum is extensive and that our app addresses only a sliver of this. While we hope to develop a mobile app that is as inclusive as it can be, we will keep our focus very concentrated for the purposes of this project.
 
 
 # Dependencies
 ## APIs
-* 
-*
-*
-*
+* [Todoist](https://developer.todoist.com/sync/v7/#get-all-projects) or [Wunderlist](https://developer.todoist.com/sync/v7/#get-all-projects)
+* [Traitify Personality API](https://app.traitify.com/developer)
+* [Google Cloud Natural Language API](https://app.traitify.com/developer)
+* [Imgur](https://apidocs.imgur.com/)
+* [Voicerss](http://www.voicerss.org/)
+* [Pixabay](https://pixabay.com/api/docs/)
+* [OkHttp3](http://square.github.io/okhttp/3.x/okhttp/okhttp3/package-summary.html)
 
-<Note to Simone: Please add more as you and the group sees fit.>
+## Toolset
+* CircleCI
+* GitHub
+* Android Studio
+* JUnit
