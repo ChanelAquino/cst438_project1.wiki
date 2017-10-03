@@ -7,6 +7,9 @@ We also realize that the Autism Spectrum is extensive and that our app addresses
 # Risk 3: Designing a Secure Database
 Since all users will be required to create an account to use the application, we will have to make the database secure when fetching user login information. Also, when a parent or caregiver initially creates an account, they have the option to send an invitation to an individual with Autism. The invitation is a key which allows the individual to create an account that is linked to the person who sent them the key. We will need to make sure all keys are randomly generated and stored securely so that not anyone can use the key to create an account.
 
+# Risk 4: UI and Functionality
+The UI must react appropriately as it was programmed. If a user clicks on the task tab, they should be able to see what is supposed to be listed in the task tab. Therefore, it is important that background processes can render the UI correctly.
+
 # Dependencies
 ## APIs
 * [Todoist](https://developer.todoist.com/sync/v7/#get-all-projects) or [Wunderlist](https://developer.todoist.com/sync/v7/#get-all-projects)
