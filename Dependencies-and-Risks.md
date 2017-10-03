@@ -19,6 +19,8 @@ The UI must react appropriately as it was programmed. If a user clicks on the ta
 * [Voicerss](http://www.voicerss.org/)
 * [Pixabay](https://pixabay.com/api/docs/)
 * [OkHttp3](http://square.github.io/okhttp/3.x/okhttp/okhttp3/package-summary.html)
+* [JAXB](https://docs.oracle.com/javase/8/docs/api/javax/xml/bind/package-summary.html)
+* [SkyBiometry Face detection and recognition](https://skybiometry.com/documentation/)
 
 ## Toolset
 * CircleCI
