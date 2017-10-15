@@ -13,3 +13,7 @@
 ## Sequence Diagram 1: Caregiver 
 
 ## Sequence Diagram 2: Individual with Autism 
+
+## App Hierarchy Diagram 1: Caregiver
+
+## App Hierarchy Diagram 2: Individual with Autism
