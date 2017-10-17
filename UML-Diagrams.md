@@ -7,7 +7,7 @@
 ### Activity Diagram 1: Caregiver
 
 ### Activity Diagram 2: Individual with Autism
-
+[https://go.gliffy.com/go/publish/12294151](https://go.gliffy.com/go/publish/12294151)
 ### Class Diagram 1: Caregiver
 
 ### Class Diagram 2: Individual
