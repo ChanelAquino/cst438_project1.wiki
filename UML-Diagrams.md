@@ -17,3 +17,4 @@
 ### Sequence Diagram 2: Individual with Autism 
 
 ### Wireframe
+[Individual](https://go.gliffy.com/go/publish/12294151)
