@@ -11,7 +11,7 @@
 ### Class Diagram 1: Caregiver
 
 ### Class Diagram 2: Individual
-
+[https://go.gliffy.com/go/publish/12293183](https://go.gliffy.com/go/publish/12293183)
 ### Sequence Diagram 1: Caregiver 
 
 ### Sequence Diagram 2: Individual with Autism 
