@@ -17,5 +17,5 @@
 ### Sequence Diagram 2: Individual with Autism 
 [https://go.gliffy.com/go/share/shdfkobbh70rnhrtkq7b](https://go.gliffy.com/go/share/shdfkobbh70rnhrtkq7b)
 ### Wireframe
-[Individual](https://go.gliffy.com/go/publish/12297744)
+[Individual](https://go.gliffy.com/go/publish/12297744)  
 [Caregiver](https://go.gliffy.com/go/share/slvq66ogxo4vppwte05g)
