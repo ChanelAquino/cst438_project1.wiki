@@ -5,7 +5,7 @@
 # Use Case Diagram 2: Individual/Caregiver Activity Interaction
 ![](http://i345.photobucket.com/albums/p371/brittanyarnold88/ActivityUseCaseDiagram_zpsro94iie9.jpg)
 # Activity Diagram 1: Caregiver
-![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-Activity-Diagram_zps11c3nli5.png)
+![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-Activity-Diagram_zpssc8dsykh.png)
 # Activity Diagram 2: Individual with Autism
 ![](http://i61.photobucket.com/albums/h63/sb2501/Individual%20Activity%20Diagram-1_zpszoo7sqni.jpg)
 This diagram shows the step by step process of actions carried out by the individual and the various paths as a result of those actions.
