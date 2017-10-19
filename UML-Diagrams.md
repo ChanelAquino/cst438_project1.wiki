@@ -9,7 +9,7 @@
 ### Activity Diagram 2: Individual with Autism
 ![](http://i61.photobucket.com/albums/h63/sb2501/Individual%20Activity%20Diagram-1_zpszoo7sqni.jpg)
 ### Class Diagram 1: Caregiver
-![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-Activity-Diagram_zps11c3nli5.png)
+![](http://i1249.photobucket.com/albums/hh515/trino2/Caregiver-Class-UML-Diagram_zpsnnxm0jak.png)
 ### Class Diagram 2: Individual
 ![](http://i61.photobucket.com/albums/h63/sb2501/Individual%20Class%20Diagram-1_zpsg39iizaz.jpg)
 ### Sequence Diagram 1: Caregiver 
