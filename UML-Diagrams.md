@@ -15,7 +15,7 @@ This diagram shows the step by step process of actions carried out by the indivi
 ![](http://i61.photobucket.com/albums/h63/sb2501/Individual%20Class%20Diagram-1_zpsg39iizaz.jpg)
 A layout of the various classes used within the application and their defined relationships.
 ### Sequence Diagram 1: Caregiver 
-[https://go.gliffy.com/go/share/s29xe403gk2xtfvahyga](https://go.gliffy.com/go/share/s29xe403gk2xtfvahyga)
+![](http://i68.tinypic.com/2cqgzeo.png)
 ### Sequence Diagram 2: Individual with Autism 
 [https://go.gliffy.com/go/share/shdfkobbh70rnhrtkq7b](https://go.gliffy.com/go/share/shdfkobbh70rnhrtkq7b)
 ### Wireframe
