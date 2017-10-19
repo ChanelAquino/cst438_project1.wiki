@@ -1,9 +1,9 @@
 ### App Hierarchy
 [https://go.gliffy.com/go/share/srjrsy9w5ueuc9vbrdew](https://go.gliffy.com/go/share/srjrsy9w5ueuc9vbrdew)
-### Use Case Diagram 1: Caregiver
-
-### Use Case Diagram 2: Individual with Autism
-
+### Use Case Diagram 1: User Log In
+![](http://i345.photobucket.com/albums/p371/brittanyarnold88/LogInUseCase_zps9ae1pqu3.jpg)
+### Use Case Diagram 2: Individual/Caregiver Activity Interaction
+![](http://i345.photobucket.com/albums/p371/brittanyarnold88/ActivityUseCaseDiagram_zpsro94iie9.jpg)
 ### Activity Diagram 1: Caregiver
 
 ### Activity Diagram 2: Individual with Autism
