@@ -17,7 +17,7 @@ A layout of the various classes used within the application and their defined re
 # Sequence Diagram 1: Caregiver 
 ![](http://i68.tinypic.com/2cqgzeo.png)
 # Sequence Diagram 2: Individual with Autism 
-[https://go.gliffy.com/go/share/shdfkobbh70rnhrtkq7b](https://go.gliffy.com/go/share/shdfkobbh70rnhrtkq7b)
+![](http://i64.tinypic.com/6r4xlw.png)
 # Wireframe
 ## Individual  
 ![](http://i61.photobucket.com/albums/h63/sb2501/Individual%20Wireframe-1_zpsmkamlg34.jpg)
