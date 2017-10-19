@@ -26,7 +26,7 @@ A layout of the various classes used within the application and their defined re
 
 ## Caregiver
 ### Notifications
-![](IMG_URL)
+![](http://i345.photobucket.com/albums/p371/brittanyarnold88/wireframe_zpsgott8af4.jpg)
 ### Progress
 ![](IMG_URL)
 ### Settings
