@@ -28,6 +28,6 @@ A layout of the various classes used within the application and their defined re
 ### Notifications
 ![](https://photos.google.com/photo/AF1QipPFTGveN7cKoXLMOK0c6z6SaCMbZNr6kWo8xsk)
 ### Progress
-![](http://i1249.photobucket.com/albums/hh515/trino2/Progress-wireframe_zpsoytbspgs.png)
+![](http://i1249.photobucket.com/albums/hh515/trino2/Progress-wireframe_zpskqar5vgg.png)
 ### Settings
 ![](http://i66.tinypic.com/zm1uop.png)
