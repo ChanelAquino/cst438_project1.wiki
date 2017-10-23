@@ -28,7 +28,7 @@ A layout of the various classes used within the application and their defined re
 ![](http://i61.photobucket.com/albums/h63/sb2501/Individual%20Wireframe-1_zpsmkamlg34.jpg)  
 ## Caregiver
 ### Notifications
-![](http://i345.photobucket.com/albums/p371/brittanyarnold88/wireframe_zpscse8v3os.jpg)  
+![](https://i.imgur.com/lqkgNXG.jpg)  
 ### Progress
 ![](http://i1249.photobucket.com/albums/hh515/trino2/Progress-wireframe_zpskqar5vgg.png)  
 ### Settings
